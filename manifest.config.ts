@@ -8,9 +8,9 @@ import pkg from "./package.json" with { type: "json" };
  */
 export default defineManifest({
     manifest_version: 3,
-    name: "BetterLMS - Redesign for Canvas",
+    name: "BetterLMS: Canvas Dark Mode, Themes & Todo List",
     version: pkg.version,
-    description: "Beautiful design for every assignment on Canvas",
+    description: "Make Canvas LMS beautiful: dark mode, custom wallpapers & accent colors, a smarter to-do list, and grades right on your dashboard.",
     icons: {
         16: "icons/icon16.png",
         32: "icons/icon32.png",

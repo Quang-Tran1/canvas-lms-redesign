@@ -1,7 +1,7 @@
 {
   "name": "canvas-lms-redesign",
-  "version": "1.3.3",
-  "description": "BetterLMS - Beautiful design for every assignment on Canvas",
+  "version": "1.3.4",
+  "description": "Make Canvas LMS beautiful: dark mode, custom wallpapers & accent colors, a smarter to-do list, and grades right on your dashboard.",
   "private": true,
   "type": "module",
   "scripts": {
